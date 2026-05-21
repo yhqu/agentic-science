@@ -1,8 +1,8 @@
-# claude-science
+# agentic-science
 
-A curated pack of scientific skills for [Claude Code](https://claude.com/claude-code). Each skill is a self-contained capability bundle covering a specific computational-biology, genomics, statistics, or scientific-reporting workflow — frontmatter, prose guidance, reference documents, and ready-to-run scripts.
+A curated pack of scientific skills for AI coding agents — Claude Code, Codex, Cursor, OpenCode, Copilot, Windsurf, Gemini, and ~45 others via the [skills.sh](https://skills.sh) ecosystem. Each skill is a self-contained capability bundle covering a specific computational-biology, genomics, statistics, or scientific-reporting workflow — frontmatter, prose guidance, reference documents, and ready-to-run scripts.
 
-These skills are designed to be installed into a project's `.claude/skills/` directory so Claude can invoke them by name, follow the documented protocols, and run the bundled scripts directly.
+The agent reads each skill's `SKILL.md`, follows the documented protocol, and runs the bundled scripts directly. Install once, use from whichever agent you have configured.
 
 ## Contents
 
@@ -29,19 +29,19 @@ The pack is published in the [skills.sh](https://skills.sh) open-agent ecosystem
 
 ```bash
 # Install the whole pack
-npx skills add 001TMF/claude-science
+npx skills add 001TMF/agentic-science
 
 # Install at the user level (~/<agent>/skills/) so every project can use it
-npx skills add 001TMF/claude-science -g
+npx skills add 001TMF/agentic-science -g
 
 # Install only specific skills
-npx skills add 001TMF/claude-science --skill scrnaseq-scanpy-core-analysis --skill bulk-rnaseq-counts-to-de-deseq2
+npx skills add 001TMF/agentic-science --skill scrnaseq-scanpy-core-analysis --skill bulk-rnaseq-counts-to-de-deseq2
 
 # Pin to a specific agent
-npx skills add 001TMF/claude-science -a claude-code
+npx skills add 001TMF/agentic-science -a claude-code
 
 # Just list what's available
-npx skills add 001TMF/claude-science --list
+npx skills add 001TMF/agentic-science --list
 ```
 
 `npx skills` handles per-agent path conventions automatically (`.claude/skills/`, `.cursor/rules/`, `.codex/skills/`, etc.) and supports both `--copy` and symlinked installs. See [skills.sh/docs](https://skills.sh/docs) for the full option set.
@@ -51,8 +51,8 @@ npx skills add 001TMF/claude-science --list
 If you don't have Node available, the repo ships a small bash installer that targets Claude Code's `.claude/skills/` path:
 
 ```bash
-git clone https://github.com/001TMF/claude-science.git
-cd claude-science
+git clone https://github.com/001TMF/agentic-science.git
+cd agentic-science
 
 ./install.sh                       # into ./.claude/skills/
 ./install.sh ~/my-project          # into a specific project

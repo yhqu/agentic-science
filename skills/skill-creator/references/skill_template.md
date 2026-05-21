@@ -1,6 +1,6 @@
 # Skill Template — The 14-Section Checklist
 
-Every claude-science skill must contain a `SKILL.md` with at least eight of the fourteen sections below, including the seven marked mandatory.
+Every agentic-science skill must contain a `SKILL.md` with at least eight of the fourteen sections below, including the seven marked mandatory.
 
 ---
 

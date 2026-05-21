@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# claude-science skillpack installer.
+# agentic-science skillpack installer.
 #
 # Copies the skills from this repository into a Claude Code project's
 # .claude/skills/ directory so the skills are discoverable by name.

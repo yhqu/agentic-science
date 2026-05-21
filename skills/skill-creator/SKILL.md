@@ -2,7 +2,7 @@
 id: "skill_c42351f0978e4dbb835107a6c56edfb1"
 name: "skill-creator"
 display-name: "Skill Creator (Meta-Skill)"
-description: "Draft, validate, and package a new claude-science skill — frontmatter, mandatory sections, reference docs, scripts, and the four validation checks. Use when designing a new reusable workflow that other skills will depend on."
+description: "Draft, validate, and package a new agentic-science skill — frontmatter, mandatory sections, reference docs, scripts, and the four validation checks. Use when designing a new reusable workflow that other skills will depend on."
 category: "methodology"
 keywords: "skill design, skill template, frontmatter, validation, references, scripts, meta-skill, scaffolding"
 version: "1.0"
@@ -11,7 +11,7 @@ last-updated: "2026-05-20"
 
 # Skill Creator
 
-A meta-skill for designing and packaging new claude-science skills. The output is a folder under `skills/<skill-name>/` containing a `SKILL.md`, a `references/` directory, and a `scripts/` directory — built to the project quality bar and passing all four validation checks.
+A meta-skill for designing and packaging new agentic-science skills. The output is a folder under `skills/<skill-name>/` containing a `SKILL.md`, a `references/` directory, and a `scripts/` directory — built to the project quality bar and passing all four validation checks.
 
 Use this when the work you're doing has the shape of a reusable workflow (same inputs, same steps, same outputs across cases) and a future agent would benefit from a saved playbook.
 
