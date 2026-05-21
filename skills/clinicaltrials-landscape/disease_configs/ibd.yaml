@@ -1,0 +1,136 @@
+disease_id: ibd
+disease_name: Inflammatory Bowel Disease
+disease_short: IBD
+
+default_conditions:
+  - "Crohn's Disease"
+  - "Ulcerative Colitis"
+  - "Inflammatory Bowel Disease"
+
+highlight_mechanisms:
+  - "Anti-IL-23 (p19)"
+  - "Anti-TL1A"
+
+highlight_sponsors:
+  - "Takeda"
+  - "AbbVie"
+  - "Johnson & Johnson"
+
+executive_highlights:
+  - "Anti-IL-23 (p19) is the most active emerging mechanism class with multiple Phase 3 programs."
+  - "Anti-TL1A is the newest hot target — at least four sponsors are racing in Phase 2."
+
+indication_categories:
+  Crohn's Disease:
+    - crohn
+  Ulcerative Colitis:
+    - ulcerative colitis
+    - uc
+  IBD unspecified:
+    - inflammatory bowel disease
+    - ibd
+
+mechanism_colors:
+  "Anti-TNF":              "#E74C3C"
+  "Anti-IL-12/23 (p40)":   "#9B59B6"
+  "Anti-IL-23 (p19)":      "#3498DB"
+  "JAK Inhibitor":         "#F39C12"
+  "Anti-Integrin":         "#27AE60"
+  "S1P Modulator":         "#1ABC9C"
+  "Anti-TL1A":             "#E67E22"
+  "Cell Therapy":          "#34495E"
+  "Microbiome / FMT":      "#16A085"
+  "Anti-IL-6":             "#8E44AD"
+  "PDE4 Inhibitor":        "#7F8C8D"
+  "Anti-IL-36":            "#C0392B"
+  "GLP-1 / Metabolic":     "#2980B9"
+
+drug_normalization:
+  cinpacid:               Cinpacid
+  imdpa:                  Imdpa
+  remicade:               Infliximab
+  humira:                 Adalimumab
+  cimzia:                 Certolizumab Pegol
+  simponi:                Golimumab
+  stelara:                Ustekinumab
+  skyrizi:                Risankizumab
+  tremfya:                Guselkumab
+  omvoh:                  Mirikizumab
+  xeljanz:                Tofacitinib
+  rinvoq:                 Upadacitinib
+  jyseleca:               Filgotinib
+  entyvio:                Vedolizumab
+  velsipity:              Etrasimod
+  zeposia:                Ozanimod
+
+mechanisms:
+  - name: "Anti-TL1A"
+    brief: "Block TNF-like ligand 1A; emerging IBD target with potential anti-fibrotic benefit."
+    drug_names: [duvakitug, tulisokibart, "PRA023", "MK-7240", "TEV-48574", "TEV48574"]
+    keywords: [tl1a, "tnfsf15", "tl-1a"]
+
+  - name: "Anti-IL-23 (p19)"
+    brief: "Selective p19 blockers spare the IL-12 / Th1 axis."
+    drug_names: [risankizumab, guselkumab, mirikizumab, brazikumab]
+    keywords: ["anti-il-23", "il23 p19", "p19 selective"]
+
+  - name: "Anti-IL-12/23 (p40)"
+    brief: "Block the shared IL-12 / IL-23 p40 subunit."
+    drug_names: [ustekinumab]
+    keywords: ["p40 subunit", "il12/23"]
+
+  - name: "Anti-TNF"
+    brief: "Mature anti-TNF class with heavy biosimilar competition."
+    drug_names: [infliximab, adalimumab, certolizumab, golimumab,
+                  "ct-p13", "sb2", "abp"]
+    keywords: [anti-tnf, "tnf-alpha", tnfα]
+
+  - name: "JAK Inhibitor"
+    brief: "Oral JAK / TYK2 small molecules."
+    drug_names: [tofacitinib, upadacitinib, filgotinib, deucravacitinib,
+                  "abrocitinib"]
+    keywords: [jak, "tyk2", "janus kinase"]
+
+  - name: "Anti-Integrin"
+    brief: "Block leukocyte trafficking via integrin or MAdCAM-1."
+    drug_names: [vedolizumab, natalizumab, etrolizumab, ontamalimab]
+    keywords: [integrin, "α4β7", "madcam"]
+
+  - name: "S1P Modulator"
+    brief: "Sphingosine-1-phosphate receptor modulators."
+    drug_names: [ozanimod, etrasimod]
+    keywords: [s1p, sphingosine]
+
+  - name: "Anti-IL-6"
+    brief: "IL-6 or IL-6R signalling blockers."
+    drug_names: [olamkicept]
+    keywords: [il-6, sgp130]
+
+  - name: "PDE4 Inhibitor"
+    brief: "Phosphodiesterase 4 inhibitors."
+    drug_names: [apremilast]
+    keywords: [pde4, phosphodiesterase]
+
+  - name: "Anti-IL-36"
+    brief: "IL-36 receptor antagonists."
+    drug_names: [spesolimab, imsidolimab]
+    keywords: [il-36, "il36r"]
+
+  - name: "GLP-1 / Metabolic"
+    brief: "GLP-1 receptor agonists with potential anti-inflammatory co-benefits."
+    drug_names: [semaglutide, tirzepatide, liraglutide]
+    keywords: [glp-1, "glp1"]
+
+  - name: "Anti-p19/TL1A Bispecific"
+    brief: "Bispecific antibodies hitting IL-23 p19 and TL1A simultaneously."
+    keywords: [bispecific, "p19/tl1a"]
+
+  - name: "Cell Therapy"
+    brief: "MSC, Treg, and other cell-based therapies (often for fistulas)."
+    drug_names: [darvadstrocel]
+    keywords: ["stem cell", "treg", "msc"]
+
+  - name: "Microbiome / FMT"
+    brief: "Fecal microbiota transplant or defined microbial consortia."
+    drug_names: [vowst, "rbx2660", "ser-287"]
+    keywords: [microbiome, fmt, "fecal microbiota"]
