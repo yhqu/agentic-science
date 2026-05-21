@@ -21,27 +21,53 @@ Skills are grouped by topic. Each lives at `skills/<skill-name>/` with its own `
 | **Scientific reporting** | docx-generation · pptx-generation · pdf-report-generation |
 | **Methodology & meta-skills** | experimental-design-statistics · data-analysis-best-practices · literature-preclinical · skill-creator |
 
-## Quickstart
+## Install
+
+Clone the repo and run the installer. The installer copies skill directories into a Claude Code project's `.claude/skills/` so the skills are discoverable by name.
 
 ```bash
-# Clone the pack
 git clone https://github.com/001TMF/claude-science.git
 cd claude-science
 
-# Copy a single skill into a Claude Code project
-cp -r skills/scrnaseq-scanpy-core-analysis /path/to/your-project/.claude/skills/
+# Install the whole pack into the current directory's .claude/skills/
+./install.sh
 
-# Or install the whole pack
+# Or install into a different project
+./install.sh ~/my-protein-project
+
+# Or install at the user level (~/.claude/skills/) so all your projects can see them
+./install.sh --global
+
+# Or install only specific skills
+./install.sh --only scrnaseq-scanpy-core-analysis,bulk-rnaseq-counts-to-de-deseq2
+
+# Just list what's available
+./install.sh --list
+```
+
+### Manual install (no shell required)
+
+If you'd rather not run a script, the pack is just files. Either copy whatever you need:
+
+```bash
+cp -r skills/scrnaseq-scanpy-core-analysis  /path/to/your-project/.claude/skills/
+```
+
+Or copy the whole pack:
+
+```bash
 cp -r skills/* /path/to/your-project/.claude/skills/
 ```
 
-Then in Claude Code:
+### Verify
+
+Open Claude Code in the project and call a skill by name:
 
 ```
 > Use the scrnaseq-scanpy-core-analysis skill to QC and cluster this dataset.
 ```
 
-Claude reads the skill's `SKILL.md`, follows the documented workflow, and runs the bundled scripts.
+Claude reads the skill's `SKILL.md`, follows the documented workflow, and runs the bundled scripts directly from `scripts/`.
 
 ## What's in a skill
 

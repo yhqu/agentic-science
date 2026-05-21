@@ -35,3 +35,14 @@ Icon
 *.log
 *.tmp
 .cache/
+
+# Internal authoring & evaluation artifacts — keep local, don't publish
+.rewrite-primer.md
+EVALUATION.md
+REVIEW.md
+NOTES.md
+SCRATCH.md
+*.scratch
+*.draft.md
+.eval-output/
+.audit/
