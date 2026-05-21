@@ -102,7 +102,7 @@ skills/<name>/
 │   └── *.R
 ```
 
-For the full authoring standard — frontmatter schema, the canonical 14 sections, when to add references, when to add scripts, the 7-point script style guide — see the companion guide repo at https://github.com/001TMF/scientific-agent-skills.
+For the full authoring standard — frontmatter schema, the canonical 14 sections, when to add references, when to add scripts, the 7-point script style guide — see the companion guide repo at https://github.com/001TMF/writing-scientific-agent-skills.
 
 ## Per-skill quality bar
 
@@ -120,4 +120,4 @@ MIT. See `LICENSE`.
 
 ## Contributing
 
-Open an issue or PR. New skills should follow the structure documented at https://github.com/001TMF/scientific-agent-skills.
+Open an issue or PR. New skills should follow the structure documented at https://github.com/001TMF/writing-scientific-agent-skills.
