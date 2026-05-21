@@ -2,7 +2,7 @@
 id: "skill_c6d296542fa14efda5c54bc618c43e46"
 name: "functional-enrichment-from-degs"
 display-name: "Functional Enrichment from DE Results (GSEA + ORA)"
-short-description: "Pathway / gene-set enrichment on differential-expression results using clusterProfiler. GSEA (rank-based, all genes) is the default; ORA (cutoff-based, significant genes only) complements it. Use after running DE to identify which pathways or biological processes drive the signal."
+description: "Pathway / gene-set enrichment on differential-expression results using clusterProfiler. GSEA (rank-based, all genes) is the default; ORA (cutoff-based, significant genes only) complements it. Use after running DE to identify which pathways or biological processes drive the signal."
 category: "functional_genomics"
 keywords: "GSEA, ORA, pathway enrichment, clusterProfiler, MSigDB, Hallmark, KEGG, Reactome, GO, leading edge"
 version: "1.0"

@@ -2,7 +2,7 @@
 id: "skill_ebb2c1a619f446e898f9e732d77a38fb"
 name: "grn-pyscenic"
 display-name: "Gene Regulatory Network Inference (pySCENIC)"
-short-description: "Infer transcription-factor regulons and per-cell TF activity from single-cell RNA-seq using pySCENIC (GRNBoost2 + cisTarget + AUCell). Use when you have ≥500 cells of scRNA-seq, want de-novo TF→target relationships supported by motif evidence, and have 16GB+ RAM and a few hours of runtime."
+description: "Infer transcription-factor regulons and per-cell TF activity from single-cell RNA-seq using pySCENIC (GRNBoost2 + cisTarget + AUCell). Use when you have ≥500 cells of scRNA-seq, want de-novo TF→target relationships supported by motif evidence, and have 16GB+ RAM and a few hours of runtime."
 category: "transcriptomics"
 keywords: "pyscenic, scenic, grn, gene regulatory network, transcription factor, regulon, cistarget, aucell, grnboost2, single-cell"
 version: "1.0"

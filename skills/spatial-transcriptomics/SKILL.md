@@ -2,7 +2,7 @@
 id: "skill_3e3a62f1c3b341ff92e7c27c9b7f5679"
 name: "spatial-transcriptomics"
 display-name: "Spatial Transcriptomics (10x Visium)"
-short-description: "Run a complete 10x Visium pipeline — QC, clustering, spatially variable genes, neighborhood enrichment, co-occurrence — on Space Ranger output, H5AD, or a built-in tissue dataset. Use when you have spot-level gene expression with spatial coordinates and need tissue domains, SVGs, and ready-to-use figures."
+description: "Run a complete 10x Visium pipeline — QC, clustering, spatially variable genes, neighborhood enrichment, co-occurrence — on Space Ranger output, H5AD, or a built-in tissue dataset. Use when you have spot-level gene expression with spatial coordinates and need tissue domains, SVGs, and ready-to-use figures."
 category: "transcriptomics"
 keywords: "spatial transcriptomics, 10x Visium, squidpy, scanpy, spatially variable genes, Moran's I, neighborhood enrichment, co-occurrence, tissue domain, Leiden"
 version: "1.0"

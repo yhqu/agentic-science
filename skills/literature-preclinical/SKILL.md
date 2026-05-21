@@ -2,7 +2,7 @@
 id: "skill_cc2276ede9074458ba29c29d3e45c5a7"
 name: "literature-preclinical"
 display-name: "Preclinical Literature Extraction"
-short-description: "Search the literature for preclinical (non-clinical) studies on a target in a disease, then extract structured in vitro (cell lines, assays, findings) and in vivo (animal models, dosing, endpoints, findings) details from each abstract. Use when surveying preclinical evidence for a drug target."
+description: "Search the literature for preclinical (non-clinical) studies on a target in a disease, then extract structured in vitro (cell lines, assays, findings) and in vivo (animal models, dosing, endpoints, findings) details from each abstract. Use when surveying preclinical evidence for a drug target."
 category: "methodology"
 keywords: "literature search, preclinical, in vitro, in vivo, xenograft, PDX, cell line, animal model, evidence synthesis, Consensus API, PubMed"
 version: "1.0"

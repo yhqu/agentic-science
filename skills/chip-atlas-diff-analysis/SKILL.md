@@ -2,7 +2,7 @@
 id: "skill_67d00809f8d640a690a94a34376d19c5"
 name: "chip-atlas-diff-analysis"
 display-name: "ChIP-Atlas Differential Region Analysis"
-short-description: "Submit two groups of public ChIP-seq, ATAC-seq, DNase-seq, or Bisulfite-seq experiments to the ChIP-Atlas Diff Analysis API and recover differential peak regions (DPR via edgeR) or differentially methylated regions (DMR via metilene). Use when you have public experiment accessions and want a server-side comparison without downloading raw data."
+description: "Submit two groups of public ChIP-seq, ATAC-seq, DNase-seq, or Bisulfite-seq experiments to the ChIP-Atlas Diff Analysis API and recover differential peak regions (DPR via edgeR) or differentially methylated regions (DMR via metilene). Use when you have public experiment accessions and want a server-side comparison without downloading raw data."
 category: "epigenomics"
 keywords: "ChIP-Atlas, differential binding, edgeR, metilene, DPR, DMR, ChIP-seq, ATAC-seq, DNase-seq, bisulfite, epigenomics, peak comparison"
 version: "1.0"

@@ -2,7 +2,7 @@
 id: "skill_ade4ef5b022242c3b9d2928427388f04"
 name: "proteomics-diff-exp"
 display-name: "Proteomics Differential Expression (limma + DEqMS)"
-short-description: "Compute differential protein abundance from TMT or label-free MS data using limma linear models with DEqMS PSM-count-aware variance shrinkage. Use when you have protein- or PSM-level intensities, biological replicates per condition, and want statistically calibrated fold changes plus QC."
+description: "Compute differential protein abundance from TMT or label-free MS data using limma linear models with DEqMS PSM-count-aware variance shrinkage. Use when you have protein- or PSM-level intensities, biological replicates per condition, and want statistically calibrated fold changes plus QC."
 category: "proteomics"
 keywords: "proteomics, mass spectrometry, TMT, LFQ, limma, DEqMS, differential expression, PSM, empirical Bayes"
 version: "1.0"

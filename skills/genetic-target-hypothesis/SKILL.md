@@ -2,7 +2,7 @@
 id: "skill_8c91a3f24b7d4c19b6e7f0a3d8e2c5719"
 name: "genetic-target-hypothesis"
 display-name: "Genetic Target Hypothesis Generator (rare-variant burden + multi-evidence)"
-short-description: "Convert a disease or phenotype into a ranked list of drug-target hypotheses with therapeutic direction (inhibit vs activate) by combining UK Biobank-style rare-variant burden test results with Open Targets, GTEx, pathway, literature, and clinical-trial evidence. Use after variant calling and gene-level testing when you need named candidate targets, not loci."
+description: "Convert a disease or phenotype into a ranked list of drug-target hypotheses with therapeutic direction (inhibit vs activate) by combining UK Biobank-style rare-variant burden test results with Open Targets, GTEx, pathway, literature, and clinical-trial evidence. Use after variant calling and gene-level testing when you need named candidate targets, not loci."
 category: "genetics"
 keywords: "rare-variant burden, SKAT-O, GeneBass, UK Biobank, target prioritisation, drug discovery, therapeutic direction, Open Targets, GTEx, pathway enrichment, Bonferroni, Benjamini-Yekutieli FDR, locus-to-gene, tractability"
 version: "1.0"

@@ -2,7 +2,7 @@
 id: "skill_a58b3f1d01fe4110a282c9ed047288ef"
 name: "gwas-to-function-twas"
 display-name: "GWAS to function via TWAS, colocalisation, MR, and druggability"
-short-description: "Move from genome-wide GWAS summary statistics to ranked, druggable target hypotheses by combining TWAS, colocalisation, Mendelian randomisation, and druggability scoring. Use when you need to convert non-coding GWAS signal into named genes with a therapeutic direction and supporting evidence."
+description: "Move from genome-wide GWAS summary statistics to ranked, druggable target hypotheses by combining TWAS, colocalisation, Mendelian randomisation, and druggability scoring. Use when you need to convert non-coding GWAS signal into named genes with a therapeutic direction and supporting evidence."
 category: "genetics"
 keywords: "TWAS, S-PrediXcan, S-MultiXcan, FUSION, colocalisation, COLOC, Mendelian randomisation, druggability, GTEx, GWAS, therapeutic directionality, drug target discovery"
 version: "1.0"

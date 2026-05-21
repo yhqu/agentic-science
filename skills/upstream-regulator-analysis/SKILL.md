@@ -2,7 +2,7 @@
 id: "skill_8bb71c9b923346e1aef6901f87def083"
 name: "upstream-regulator-analysis"
 display-name: "Upstream Regulator Analysis (ChIP-Atlas × DE)"
-short-description: "Identify transcription factors driving a differential-expression result by integrating ChIP-Atlas peak enrichment with a Fisher's-exact overlap test and a directional concordance signal (activator vs repressor). Use when you have bulk RNA-seq DE results and want a mechanistic TF-level interpretation beyond gene-set enrichment."
+description: "Identify transcription factors driving a differential-expression result by integrating ChIP-Atlas peak enrichment with a Fisher's-exact overlap test and a directional concordance signal (activator vs repressor). Use when you have bulk RNA-seq DE results and want a mechanistic TF-level interpretation beyond gene-set enrichment."
 category: "multi_omics"
 keywords: "transcription factor, upstream regulator, chip-atlas, de results, regulon, activator, repressor, fisher exact, regulatory score"
 version: "1.0"

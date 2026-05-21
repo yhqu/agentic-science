@@ -2,7 +2,7 @@
 id: "skill_47d8c3659b0c4e74b3fce7061d7a8bf7"
 name: "chip-atlas-target-genes"
 display-name: "ChIP-Atlas Target Genes"
-short-description: "For a single transcription factor or chromatin regulator, download ChIP-Atlas's pre-computed per-gene MACS2 binding scores across every public ChIP-seq experiment, rank the targets, optionally subset to specific cell types, and integrate the pre-embedded STRING interaction scores. Use when you have one TF in mind and want a ranked list of its candidate target genes."
+description: "For a single transcription factor or chromatin regulator, download ChIP-Atlas's pre-computed per-gene MACS2 binding scores across every public ChIP-seq experiment, rank the targets, optionally subset to specific cell types, and integrate the pre-embedded STRING interaction scores. Use when you have one TF in mind and want a ranked list of its candidate target genes."
 category: "epigenomics"
 keywords: "ChIP-Atlas, target genes, MACS2, transcription factor, ChIP-seq, regulator targets, STRING, epigenomics"
 version: "1.0"

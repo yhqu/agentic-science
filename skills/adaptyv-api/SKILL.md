@@ -2,7 +2,7 @@
 id: "skill_049e136a73b54af3a6e70cf50cce7bc8"
 name: "adaptyv-api"
 display-name: "Adaptyv Foundry API"
-short-description: "Programmatically run protein characterization assays on the Adaptyv Bio foundry — expression, BLI/SPR binding screening, affinity kinetics, thermostability, and fluorescence — through the experiment-draft / quote / confirm lifecycle. Use when you have a list of protein sequences to send out for wet-lab characterization."
+description: "Programmatically run protein characterization assays on the Adaptyv Bio foundry — expression, BLI/SPR binding screening, affinity kinetics, thermostability, and fluorescence — through the experiment-draft / quote / confirm lifecycle. Use when you have a list of protein sequences to send out for wet-lab characterization."
 category: "wet_lab"
 keywords: "adaptyv, foundry api, BLI, SPR, protein expression, affinity, KD, thermostability, nanoDSF, cell-free expression, fluorescence, experiment lifecycle"
 version: "1.0"

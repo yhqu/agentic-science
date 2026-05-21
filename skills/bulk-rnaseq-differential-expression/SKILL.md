@@ -2,7 +2,7 @@
 id: "skill_029ab7d5d19c46458aa423dcebc8cda0"
 name: "bulk-rnaseq-differential-expression"
 display-name: "Bulk RNA-seq DE Methodology and Interpretation"
-short-description: "Methodology and interpretation guide for differential expression analysis of bulk RNA-seq: FDR vs raw p, LFC thresholds, common errors, statistical pitfalls. Use this before or alongside a DE pipeline skill — it covers the *why* behind the cutoffs and the *what could go wrong* that no pipeline tool checks for you."
+description: "Methodology and interpretation guide for differential expression analysis of bulk RNA-seq: FDR vs raw p, LFC thresholds, common errors, statistical pitfalls. Use this before or alongside a DE pipeline skill — it covers the *why* behind the cutoffs and the *what could go wrong* that no pipeline tool checks for you."
 category: "methodology"
 keywords: "differential expression, RNA-seq, padj, FDR, log2 fold change, multiple testing, Benjamini-Hochberg, effect size, statistical interpretation, methodology"
 version: "1.0"

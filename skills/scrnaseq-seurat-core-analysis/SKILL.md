@@ -2,7 +2,7 @@
 id: "skill_f98eba8f6f30454592d2cfa8c571b056"
 name: "scrnaseq-seurat-core-analysis"
 display-name: "Single-Cell RNA-seq Core Analysis (Seurat)"
-short-description: "End-to-end scRNA-seq analysis in R using Seurat v5 — QC, SCTransform, Harmony / CCA / RPCA integration, clustering, annotation, pseudobulk DE. Use when working in R/Bioconductor and the upstream stack is already Seurat-based."
+description: "End-to-end scRNA-seq analysis in R using Seurat v5 — QC, SCTransform, Harmony / CCA / RPCA integration, clustering, annotation, pseudobulk DE. Use when working in R/Bioconductor and the upstream stack is already Seurat-based."
 category: "transcriptomics"
 keywords: "seurat, scrnaseq, single-cell, harmony, sctransform, doubletfinder, singler, muscat, deseq2, pseudobulk, integration"
 version: "1.0"

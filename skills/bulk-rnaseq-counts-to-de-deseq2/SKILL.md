@@ -2,7 +2,7 @@
 id: "skill_c93f09394b694feab77e0fd6adc9a42d"
 name: "bulk-rnaseq-counts-to-de-deseq2"
 display-name: "Bulk RNA-seq Differential Expression with DESeq2"
-short-description: "End-to-end DESeq2 pipeline that turns a raw count matrix into a ranked, shrunken, QC-checked DE result table. Use when you have integer counts and biological replicates and need to identify differentially expressed genes between two or more conditions."
+description: "End-to-end DESeq2 pipeline that turns a raw count matrix into a ranked, shrunken, QC-checked DE result table. Use when you have integer counts and biological replicates and need to identify differentially expressed genes between two or more conditions."
 category: "transcriptomics"
 keywords: "RNA-seq, DESeq2, differential expression, count matrix, apeglm, LFC shrinkage, padj, dispersion, PCA, volcano plot"
 version: "1.0"

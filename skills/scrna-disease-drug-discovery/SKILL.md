@@ -2,7 +2,7 @@
 id: "skill_96b622c3b9cc41b78022d512823303e1"
 name: "scrna-disease-drug-discovery"
 display-name: "scRNA-seq Disease & Drug Target Discovery"
-short-description: "Integrate scRNA-seq differential expression, pathway enrichment, and ligand–receptor analysis with human genetic evidence (Open Targets, GeneBass, TWAS, eQTL) to prioritize disease drug targets. Use when you have disease-vs-control single-cell data and want a ranked list of druggable targets backed by convergent multi-omics evidence."
+description: "Integrate scRNA-seq differential expression, pathway enrichment, and ligand–receptor analysis with human genetic evidence (Open Targets, GeneBass, TWAS, eQTL) to prioritize disease drug targets. Use when you have disease-vs-control single-cell data and want a ranked list of druggable targets backed by convergent multi-omics evidence."
 category: "transcriptomics"
 keywords: "scrnaseq, drug discovery, target prioritization, open targets, pseudobulk de, gsea, liana, ligand receptor, gwas, twas, eqtl, genebass, decoupler"
 version: "1.0"

@@ -2,7 +2,7 @@
 id: "skill_257f39ccf13e46b68e4186607d9ae10a"
 name: "pcr-primer-design"
 display-name: "PCR Primer Design"
-short-description: "Design and validate primers for PCR, qPCR, TaqMan probes, multiplex, and sequencing assays with thermodynamic QC and MIQE-compliant reporting. Use when you need oligos for any nucleic-acid amplification experiment."
+description: "Design and validate primers for PCR, qPCR, TaqMan probes, multiplex, and sequencing assays with thermodynamic QC and MIQE-compliant reporting. Use when you need oligos for any nucleic-acid amplification experiment."
 category: "wet_lab"
 keywords: "primer design, qPCR, MIQE, TaqMan, primer3, melting temperature, primer dimer, secondary structure, Primer-BLAST, multiplex PCR"
 version: "1.0"

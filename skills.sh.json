@@ -1,0 +1,105 @@
+{
+  "$schema": "https://skills.sh/schemas/skills.sh.schema.json",
+  "notGrouped": "bottom",
+  "groupings": [
+    {
+      "title": "Single-cell transcriptomics",
+      "description": "scRNA-seq from raw counts through annotation, trajectories, cell-cell communication, spatial, and disease-target hypotheses.",
+      "skills": [
+        "scrnaseq-scanpy-core-analysis",
+        "scrnaseq-seurat-core-analysis",
+        "scrna-trajectory-inference",
+        "scrna-disease-drug-discovery",
+        "cell-cell-communication",
+        "spatial-transcriptomics"
+      ]
+    },
+    {
+      "title": "Bulk transcriptomics",
+      "description": "Bulk RNA-seq differential expression, clustering, and downstream enrichment.",
+      "skills": [
+        "bulk-rnaseq-counts-to-de-deseq2",
+        "bulk-rnaseq-differential-expression",
+        "bulk-omics-clustering",
+        "functional-enrichment-from-degs"
+      ]
+    },
+    {
+      "title": "Epigenomics (ChIP-Atlas)",
+      "description": "ChIP-Atlas API workflows: differential analysis, peak enrichment, and target-gene linkage.",
+      "skills": [
+        "chip-atlas-diff-analysis",
+        "chip-atlas-peak-enrichment",
+        "chip-atlas-target-genes"
+      ]
+    },
+    {
+      "title": "Statistical genetics",
+      "description": "GWAS, variant annotation, PRS, Mendelian randomisation, and rare-variant-driven target hypotheses.",
+      "skills": [
+        "genetic-variant-annotation",
+        "gwas-to-function-twas",
+        "mendelian-randomization-twosamplemr",
+        "polygenic-risk-score-prs-catalog",
+        "genetic-target-hypothesis"
+      ]
+    },
+    {
+      "title": "Functional genomics and networks",
+      "description": "CRISPR screens, gene essentiality, co-expression networks, GRN inference, and upstream regulator analysis.",
+      "skills": [
+        "pooled-crispr-screens",
+        "gene-essentiality",
+        "coexpression-network",
+        "grn-pyscenic",
+        "upstream-regulator-analysis"
+      ]
+    },
+    {
+      "title": "Proteomics and multi-omics",
+      "description": "Differential proteomics with limma+DEqMS, MOFA-based multi-omics integration, and pathway-level enrichment.",
+      "skills": [
+        "proteomics-diff-exp",
+        "multi-omics-integration",
+        "pathway-enrichment"
+      ]
+    },
+    {
+      "title": "Clinical and translational",
+      "description": "Survival modelling, longitudinal disease progression, biomarker panels, and clinical-trial landscape.",
+      "skills": [
+        "survival-analysis-clinical",
+        "disease-progression-longitudinal",
+        "clinicaltrials-landscape",
+        "lasso-biomarker-panel"
+      ]
+    },
+    {
+      "title": "Wet-lab and external APIs",
+      "description": "Primer design and the Adaptyv Bio lab-submission API.",
+      "skills": [
+        "pcr-primer-design",
+        "adaptyv-api"
+      ]
+    },
+    {
+      "title": "Scientific reporting",
+      "description": "Generate publication-ready DOCX, PPTX, and PDF artefacts from analysis outputs.",
+      "skills": [
+        "docx-generation",
+        "pptx-generation",
+        "pdf-report-generation"
+      ]
+    },
+    {
+      "title": "Methodology and meta-skills",
+      "description": "Experimental design, data-analysis discipline, literature workflows, and the skill-creator template.",
+      "skills": [
+        "experimental-design-statistics",
+        "data-analysis-best-practices",
+        "literature-preclinical",
+        "skill-creator"
+      ]
+    }
+  ]
+}

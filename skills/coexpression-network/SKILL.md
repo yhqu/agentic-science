@@ -2,7 +2,7 @@
 id: "skill_2484cfbd7397411994abc0b09649f3fb"
 name: "coexpression-network"
 display-name: "Gene Co-expression Networks (WGCNA)"
-short-description: "Build weighted gene co-expression networks from normalized RNA-seq, identify modules of coordinately expressed genes, correlate modules with sample traits, and surface hub genes. Use when you have at least 15 samples (ideally 20+), normalized expression data (VST/rlog/TPM — not raw counts), and want to find gene modules associated with phenotypes."
+description: "Build weighted gene co-expression networks from normalized RNA-seq, identify modules of coordinately expressed genes, correlate modules with sample traits, and surface hub genes. Use when you have at least 15 samples (ideally 20+), normalized expression data (VST/rlog/TPM — not raw counts), and want to find gene modules associated with phenotypes."
 category: "transcriptomics"
 keywords: "wgcna, co-expression, gene module, hub gene, scale-free network, eigengene, module-trait correlation, blockwiseModules"
 version: "1.0"

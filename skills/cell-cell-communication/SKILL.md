@@ -2,7 +2,7 @@
 id: "skill_53371046da8940d0bb3330803fa33acc"
 name: "cell-cell-communication"
 display-name: "Cell-Cell Communication Analysis (CellChat v2)"
-short-description: "Infer ligand-receptor signaling networks from annotated single-cell RNA-seq data and produce publication-ready communication plots. Use when you have a Seurat object with cell type labels and want to map sender/receiver/mediator roles, pathway activity, or cell-cell interaction matrices."
+description: "Infer ligand-receptor signaling networks from annotated single-cell RNA-seq data and produce publication-ready communication plots. Use when you have a Seurat object with cell type labels and want to map sender/receiver/mediator roles, pathway activity, or cell-cell interaction matrices."
 category: "transcriptomics"
 keywords: "cell-cell communication, ligand-receptor, CellChat, signaling networks, scRNA-seq, Seurat, cell signaling, chord diagram, pathway analysis"
 version: "1.0"

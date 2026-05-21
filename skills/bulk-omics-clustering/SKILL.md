@@ -2,7 +2,7 @@
 id: "skill_21c4134d6e0745a08e4c9431dafaf6c8"
 name: "bulk-omics-clustering"
 display-name: "Unsupervised Clustering for Bulk Omics"
-short-description: "Sample- or feature-level clustering on bulk transcriptomics, proteomics, and metabolomics matrices using hierarchical, k-means, HDBSCAN, and Gaussian mixture models, with optimal-k selection, stability testing, and cluster characterization. Use when you need to identify subgroups, gene modules, or batch/outlier structure in a quantitative matrix."
+description: "Sample- or feature-level clustering on bulk transcriptomics, proteomics, and metabolomics matrices using hierarchical, k-means, HDBSCAN, and Gaussian mixture models, with optimal-k selection, stability testing, and cluster characterization. Use when you need to identify subgroups, gene modules, or batch/outlier structure in a quantitative matrix."
 category: "multi_omics"
 keywords: "clustering, hierarchical, k-means, HDBSCAN, GMM, silhouette, dendrogram, PCA, UMAP, gene modules, subtype discovery"
 version: "1.0"

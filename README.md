@@ -23,37 +23,53 @@ Skills are grouped by topic. Each lives at `skills/<skill-name>/` with its own `
 
 ## Install
 
-Clone the repo and run the installer. The installer copies skill directories into a Claude Code project's `.claude/skills/` so the skills are discoverable by name.
+### Recommended — via `skills` CLI (works with 50+ agents)
+
+The pack is published in the [skills.sh](https://skills.sh) open-agent ecosystem. The same command installs into whichever agent you have configured (Claude Code, Codex, Cursor, OpenCode, Copilot, Windsurf, Gemini, …):
+
+```bash
+# Install the whole pack
+npx skills add 001TMF/claude-science
+
+# Install at the user level (~/<agent>/skills/) so every project can use it
+npx skills add 001TMF/claude-science -g
+
+# Install only specific skills
+npx skills add 001TMF/claude-science --skill scrnaseq-scanpy-core-analysis --skill bulk-rnaseq-counts-to-de-deseq2
+
+# Pin to a specific agent
+npx skills add 001TMF/claude-science -a claude-code
+
+# Just list what's available
+npx skills add 001TMF/claude-science --list
+```
+
+`npx skills` handles per-agent path conventions automatically (`.claude/skills/`, `.cursor/rules/`, `.codex/skills/`, etc.) and supports both `--copy` and symlinked installs. See [skills.sh/docs](https://skills.sh/docs) for the full option set.
+
+### Alternative — bundled `install.sh` (Claude Code only)
+
+If you don't have Node available, the repo ships a small bash installer that targets Claude Code's `.claude/skills/` path:
 
 ```bash
 git clone https://github.com/001TMF/claude-science.git
 cd claude-science
 
-# Install the whole pack into the current directory's .claude/skills/
-./install.sh
-
-# Or install into a different project
-./install.sh ~/my-protein-project
-
-# Or install at the user level (~/.claude/skills/) so all your projects can see them
-./install.sh --global
-
-# Or install only specific skills
+./install.sh                       # into ./.claude/skills/
+./install.sh ~/my-project          # into a specific project
+./install.sh --global              # into ~/.claude/skills/
 ./install.sh --only scrnaseq-scanpy-core-analysis,bulk-rnaseq-counts-to-de-deseq2
-
-# Just list what's available
-./install.sh --list
+./install.sh --list                # list without installing
 ```
 
-### Manual install (no shell required)
+### Manual install (no tooling required)
 
-If you'd rather not run a script, the pack is just files. Either copy whatever you need:
+The pack is just files. Copy whatever you need:
 
 ```bash
-cp -r skills/scrnaseq-scanpy-core-analysis  /path/to/your-project/.claude/skills/
+cp -r skills/scrnaseq-scanpy-core-analysis /path/to/your-project/.claude/skills/
 ```
 
-Or copy the whole pack:
+Or copy everything:
 
 ```bash
 cp -r skills/* /path/to/your-project/.claude/skills/
@@ -61,13 +77,13 @@ cp -r skills/* /path/to/your-project/.claude/skills/
 
 ### Verify
 
-Open Claude Code in the project and call a skill by name:
+Open your agent in the project and call a skill by name:
 
 ```
 > Use the scrnaseq-scanpy-core-analysis skill to QC and cluster this dataset.
 ```
 
-Claude reads the skill's `SKILL.md`, follows the documented workflow, and runs the bundled scripts directly from `scripts/`.
+The agent reads the skill's `SKILL.md`, follows the documented workflow, and runs the bundled scripts directly from `scripts/`.
 
 ## What's in a skill
 

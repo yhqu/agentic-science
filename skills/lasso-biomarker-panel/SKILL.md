@@ -2,7 +2,7 @@
 id: "skill_adf44e2bf062460e9fab6506a2ffd37f"
 name: "lasso-biomarker-panel"
 display-name: "LASSO Biomarker Panel Discovery & Validation"
-short-description: "Select a minimal (5–15 feature) biomarker panel from high-dimensional omics with nested-CV penalized logistic regression and stability selection; validate on an independent cohort. Use when you need a parsimonious binary classifier with AUC/ROC and feature-stability evidence."
+description: "Select a minimal (5–15 feature) biomarker panel from high-dimensional omics with nested-CV penalized logistic regression and stability selection; validate on an independent cohort. Use when you need a parsimonious binary classifier with AUC/ROC and feature-stability evidence."
 category: "clinical"
 keywords: "LASSO, elastic net, glmnet, biomarker panel, nested cross-validation, stability selection, ROC, AUC, calibration, clinical prediction"
 version: "1.0"

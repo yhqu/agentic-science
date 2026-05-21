@@ -2,7 +2,7 @@
 id: "skill_ee103762e6224a359d8ed5a527a25cea"
 name: "genetic-variant-annotation"
 display-name: "Genetic Variant Annotation (VEP / SNPEff)"
-short-description: "Annotate a VCF with functional consequences, clinical significance, population frequencies, and pathogenicity scores using Ensembl VEP or SNPEff. Use when you have called variants and need gene impact, ClinVar links, or CADD/REVEL prioritisation."
+description: "Annotate a VCF with functional consequences, clinical significance, population frequencies, and pathogenicity scores using Ensembl VEP or SNPEff. Use when you have called variants and need gene impact, ClinVar links, or CADD/REVEL prioritisation."
 category: "genetics"
 keywords: "variant annotation, VCF, Ensembl VEP, SNPEff, ClinVar, CADD, REVEL, gnomAD, ACMG, pathogenicity, consequence terms, variant calling, GRCh38, GRCh37"
 version: "1.0"

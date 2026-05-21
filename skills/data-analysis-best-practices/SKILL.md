@@ -2,7 +2,7 @@
 id: "skill_0bed7733595f47ceb58314b45de5ce58"
 name: "data-analysis-best-practices"
 display-name: "Data Analysis Best Practices"
-short-description: "Pre-analysis validation, missing-data handling, multiple-testing correction, batch-effect checks, reproducibility, and seed/version pinning for any data analysis. Use whenever you're handed a dataset to analyze — before the first model is fit."
+description: "Pre-analysis validation, missing-data handling, multiple-testing correction, batch-effect checks, reproducibility, and seed/version pinning for any data analysis. Use whenever you're handed a dataset to analyze — before the first model is fit."
 category: "methodology"
 keywords: "data validation, missing data, imputation, multiple testing, batch effects, reproducibility, seed, version pinning, environment, QC, sanity checks"
 version: "1.0"

@@ -2,7 +2,7 @@
 id: "skill_276abfccf876401c8a5c1f0badd0d588"
 name: "pooled-crispr-screens"
 display-name: "Pooled CRISPR Screen Analysis (Perturb-seq / CROP-seq)"
-short-description: "Tiered analysis of pooled CRISPR screens with single-cell readout: fast t-test screening, on-target validation, and batch-corrected DE. Use when you have Perturb-seq, CROP-seq, or CRISPRi/a/ko screens with 10X Feature Barcoding output and want to call hit perturbations with transcriptional phenotypes."
+description: "Tiered analysis of pooled CRISPR screens with single-cell readout: fast t-test screening, on-target validation, and batch-corrected DE. Use when you have Perturb-seq, CROP-seq, or CRISPRi/a/ko screens with 10X Feature Barcoding output and want to call hit perturbations with transcriptional phenotypes."
 category: "functional_genomics"
 keywords: "perturb-seq, crop-seq, crispri, crispra, crisprko, single-cell crispr, feature barcoding, sgrna assignment, glmgampoi, outlier detection"
 version: "1.0"

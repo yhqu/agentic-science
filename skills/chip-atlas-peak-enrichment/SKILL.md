@@ -2,7 +2,7 @@
 id: "skill_cda3e9616b9a4f38a226358a40de96a1"
 name: "chip-atlas-peak-enrichment"
 display-name: "ChIP-Atlas Peak Enrichment"
-short-description: "Submit a gene list to the ChIP-Atlas Enrichment Analysis API and recover the transcription factors, chromatin modifiers, and histone marks whose public ChIP-seq peaks cluster near those gene promoters. Use when you have a candidate gene set and want a ranked, FDR-controlled list of regulators across 430,000+ public ChIP-seq experiments."
+description: "Submit a gene list to the ChIP-Atlas Enrichment Analysis API and recover the transcription factors, chromatin modifiers, and histone marks whose public ChIP-seq peaks cluster near those gene promoters. Use when you have a candidate gene set and want a ranked, FDR-controlled list of regulators across 430,000+ public ChIP-seq experiments."
 category: "epigenomics"
 keywords: "ChIP-Atlas, peak enrichment, transcription factors, ChIP-seq, Fisher exact, regulator discovery, gene list, epigenomics"
 version: "1.0"

@@ -2,7 +2,7 @@
 id: "skill_6c17cd54f08b4e729a303843bdfb7646"
 name: "pdf-report-generation"
 display-name: "PDF Report Generation"
-short-description: "Generate professional, scientifically-styled PDF reports with ReportLab Platypus — title block, embedded figures, styled tables, callout boxes, headers, footers with page numbers, and section dividers. Use when the user explicitly asks for a PDF, a polished report, or a self-contained deliverable to share outside the platform."
+description: "Generate professional, scientifically-styled PDF reports with ReportLab Platypus — title block, embedded figures, styled tables, callout boxes, headers, footers with page numbers, and section dividers. Use when the user explicitly asks for a PDF, a polished report, or a self-contained deliverable to share outside the platform."
 category: "reporting"
 keywords: "pdf, reportlab, platypus, scientific report, report generation, tables, figures, callouts, page numbering, brand styling"
 version: "1.0"

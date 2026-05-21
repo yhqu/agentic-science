@@ -2,7 +2,7 @@
 id: "skill_81898dd1626741f7a8a374020a4a38f7"
 name: "gene-essentiality"
 display-name: "Gene Essentiality Analysis (DepMap CRISPR Screens)"
-short-description: "Query, interpret, and integrate DepMap (Cancer Dependency Map) CRISPR knockout essentiality scores — including CERES, Chronos, gene-effect inversion, pan-essential vs selective-essential separation, and integration with expression / mutation / proteomics. Use when you need to know whether a gene is a dependency in a tumour type, find selective vulnerabilities, or correlate essentiality with another omics layer."
+description: "Query, interpret, and integrate DepMap (Cancer Dependency Map) CRISPR knockout essentiality scores — including CERES, Chronos, gene-effect inversion, pan-essential vs selective-essential separation, and integration with expression / mutation / proteomics. Use when you need to know whether a gene is a dependency in a tumour type, find selective vulnerabilities, or correlate essentiality with another omics layer."
 category: "functional_genomics"
 keywords: "depmap, ceres, chronos, gene effect, essentiality, dependency, selective essentiality, achilles, cell-line genomics, fitness screen"
 version: "1.0"

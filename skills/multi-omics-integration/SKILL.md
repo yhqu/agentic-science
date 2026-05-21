@@ -2,7 +2,7 @@
 id: "skill_4325b4680a49406fab3809f104f6bcb9"
 name: "multi-omics-integration"
 display-name: "Multi-Omics Integration (MOFA+)"
-short-description: "Decompose two or more omics layers into interpretable latent factors with MOFA+, identifying shared vs view-specific sources of variation, factor–trait associations, and per-feature weights. Use when you have multiple omics measured on overlapping samples and want a low-dimensional integrated representation."
+description: "Decompose two or more omics layers into interpretable latent factors with MOFA+, identifying shared vs view-specific sources of variation, factor–trait associations, and per-feature weights. Use when you have multiple omics measured on overlapping samples and want a low-dimensional integrated representation."
 category: "multi_omics"
 keywords: "MOFA, MOFA+, MOFA2, multi-omics integration, factor analysis, latent factors, variance decomposition, CLL, patient stratification, multi-view"
 version: "1.0"

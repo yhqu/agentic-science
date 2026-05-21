@@ -2,7 +2,7 @@
 id: "skill_71c915d91ca64bc6a59acf61ecc6280a"
 name: "clinicaltrials-landscape"
 display-name: "ClinicalTrials.gov Disease Landscape Scanner"
-short-description: "Pull every active trial for a disease from the ClinicalTrials.gov API v2, classify by mechanism of action, and produce a competitive landscape with phase/sponsor/geography breakdowns. Use when scoping the trial landscape for a target or indication."
+description: "Pull every active trial for a disease from the ClinicalTrials.gov API v2, classify by mechanism of action, and produce a competitive landscape with phase/sponsor/geography breakdowns. Use when scoping the trial landscape for a target or indication."
 category: "clinical"
 keywords: "clinical trials, ClinicalTrials.gov, mechanism of action, sponsor landscape, phase distribution, IBD, competitive intelligence"
 version: "1.0"

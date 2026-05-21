@@ -2,7 +2,7 @@
 id: "skill_47a04da498f246e7a745c09e95846970"
 name: "mendelian-randomization-twosamplemr"
 display-name: "Two-Sample Mendelian Randomization"
-short-description: "Estimate causal effects of an exposure on an outcome using genetic instruments and GWAS summary statistics. Use when you have GWAS for both traits and need a causal (not observational) effect estimate."
+description: "Estimate causal effects of an exposure on an outcome using genetic instruments and GWAS summary statistics. Use when you have GWAS for both traits and need a causal (not observational) effect estimate."
 category: "genetics"
 keywords: "mendelian randomization, MR, causal inference, two-sample MR, TwoSampleMR, IVW, MR-Egger, weighted median, Steiger, MR-PRESSO, OpenGWAS, instrumental variables"
 version: "1.0"

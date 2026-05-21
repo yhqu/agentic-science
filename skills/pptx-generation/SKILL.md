@@ -2,7 +2,7 @@
 id: "skill_e7cd3ff6915d427081e0f642ebabe9b6"
 name: "pptx-generation"
 display-name: "PowerPoint Generation"
-short-description: "Generate professional, scientifically-styled PowerPoint (.pptx) decks with python-pptx — title slide, bullet slides, tables, embedded figures, stat callouts, and footers — using a 16:9 widescreen layout. Use when the user explicitly asks for slides, a presentation, or a deck."
+description: "Generate professional, scientifically-styled PowerPoint (.pptx) decks with python-pptx — title slide, bullet slides, tables, embedded figures, stat callouts, and footers — using a 16:9 widescreen layout. Use when the user explicitly asks for slides, a presentation, or a deck."
 category: "reporting"
 keywords: "pptx, powerpoint, python-pptx, slide deck, presentation, scientific slides, figures, tables, brand styling"
 version: "1.0"

@@ -2,7 +2,7 @@
 id: "skill_2ae9b55b1fee4603b04b008ff21603de"
 name: "disease-progression-longitudinal"
 display-name: "Disease Progression Trajectory Analysis"
-short-description: "Reconstruct consensus disease trajectories from longitudinal patient omics data, assign pseudotime, identify trajectory-associated features, and validate against clinical outcomes. Use when you have ≥10 patients with ≥3 timepoints each."
+description: "Reconstruct consensus disease trajectories from longitudinal patient omics data, assign pseudotime, identify trajectory-associated features, and validate against clinical outcomes. Use when you have ≥10 patients with ≥3 timepoints each."
 category: "clinical"
 keywords: "disease progression, pseudotime, longitudinal, trajectory alignment, TimeAx, linear mixed models, hidden Markov model, polynomial regression"
 version: "1.0"

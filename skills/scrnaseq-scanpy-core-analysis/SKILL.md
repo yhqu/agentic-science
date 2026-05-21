@@ -2,7 +2,7 @@
 id: "skill_737e1934d0cb457c961d03580a7c2128"
 name: "scrnaseq-scanpy-core-analysis"
 display-name: "Single-Cell RNA-seq Core Analysis (Scanpy)"
-short-description: "End-to-end scRNA-seq analysis in Python using Scanpy and the scverse stack — QC, normalization, integration, clustering, annotation, pseudobulk DE. Use when analyzing 10X / Drop-seq / Smart-seq data and you want a Python (not R) workflow."
+description: "End-to-end scRNA-seq analysis in Python using Scanpy and the scverse stack — QC, normalization, integration, clustering, annotation, pseudobulk DE. Use when analyzing 10X / Drop-seq / Smart-seq data and you want a Python (not R) workflow."
 category: "transcriptomics"
 keywords: "scanpy, scrnaseq, single-cell, scvi, harmony, leiden, anndata, celltypist, scrublet, pseudobulk, deseq2, integration"
 version: "1.0"

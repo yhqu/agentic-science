@@ -2,7 +2,7 @@
 id: "skill_60e32acd43894aa19a9725efbce1e777"
 name: "polygenic-risk-score-prs-catalog"
 display-name: "Polygenic Risk Scores from the PGS Catalog"
-short-description: "Apply published, peer-reviewed polygenic score weights from the PGS Catalog to target genotypes, with multi-trait scoring and ancestry-stratified reporting. Use when you need PRS without re-fitting weights from raw GWAS summary statistics."
+description: "Apply published, peer-reviewed polygenic score weights from the PGS Catalog to target genotypes, with multi-trait scoring and ancestry-stratified reporting. Use when you need PRS without re-fitting weights from raw GWAS summary statistics."
 category: "genetics"
 keywords: "polygenic risk score, PRS, PGS Catalog, bigsnpr, 1000 Genomes, multi-trait scoring, ancestry, cardiometabolic, genome scoring"
 version: "1.0"

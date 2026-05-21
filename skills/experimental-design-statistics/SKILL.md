@@ -2,7 +2,7 @@
 id: "skill_c25a06e187264b2db2b799062458203e"
 name: "experimental-design-statistics"
 display-name: "Experimental Design and Statistical Planning"
-short-description: "Plan genomics experiments with power analysis, sample size estimation, batch-balanced layouts, and multiple-testing strategy. Use when designing a new RNA-seq, scRNA-seq, ATAC-seq, ChIP-seq, methylation, or proteomics study before any samples are processed."
+description: "Plan genomics experiments with power analysis, sample size estimation, batch-balanced layouts, and multiple-testing strategy. Use when designing a new RNA-seq, scRNA-seq, ATAC-seq, ChIP-seq, methylation, or proteomics study before any samples are processed."
 category: "methodology"
 keywords: "power analysis, sample size, batch design, OSAT, RNASeqPower, ssizeRNA, multiple testing, FDR, IHW, Benjamini-Hochberg, pilot data, dispersion, confounding"
 version: "1.0"

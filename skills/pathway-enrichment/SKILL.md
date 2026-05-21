@@ -2,7 +2,7 @@
 id: "skill_829b41ff6af64de7be92edfefce312cc"
 name: "pathway-enrichment"
 display-name: "Pathway Enrichment Analysis (ORA, GSEA, EnrichR)"
-short-description: "Choose between Over-Representation Analysis (ORA), Gene Set Enrichment Analysis (GSEA), and EnrichR, and apply them correctly to KEGG, Reactome, GO, and MSigDB. Use when you have a gene list (ORA) or a ranked gene list (GSEA) and want to identify enriched pathways or gene sets."
+description: "Choose between Over-Representation Analysis (ORA), Gene Set Enrichment Analysis (GSEA), and EnrichR, and apply them correctly to KEGG, Reactome, GO, and MSigDB. Use when you have a gene list (ORA) or a ranked gene list (GSEA) and want to identify enriched pathways or gene sets."
 category: "methodology"
 keywords: "ORA, GSEA, EnrichR, hypergeometric, KEGG, Reactome, GO, MSigDB, clusterProfiler, gseapy, pathway, enrichment"
 version: "1.0"

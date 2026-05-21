@@ -2,7 +2,7 @@
 id: "skill_21611a94f7534034a69782b31441cf4f"
 name: "scrna-trajectory-inference"
 display-name: "Single-Cell Trajectory Inference"
-short-description: "Reconstruct differentiation trajectories from scRNA-seq using PAGA, diffusion pseudotime, scVelo RNA velocity, and CellRank fate probabilities. Use when ordering cells along a developmental axis, identifying branch points, or computing cell-fate probabilities."
+description: "Reconstruct differentiation trajectories from scRNA-seq using PAGA, diffusion pseudotime, scVelo RNA velocity, and CellRank fate probabilities. Use when ordering cells along a developmental axis, identifying branch points, or computing cell-fate probabilities."
 category: "transcriptomics"
 keywords: "trajectory, pseudotime, paga, dpt, scvelo, cellrank, rna velocity, fate mapping, single-cell, differentiation"
 version: "1.0"

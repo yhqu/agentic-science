@@ -2,7 +2,7 @@
 id: "skill_9146ce8965f54738bbe5ec72e8f55c6a"
 name: "docx-generation"
 display-name: "Word Document Generation"
-short-description: "Generate professional, scientifically-styled Word (.docx) reports with python-docx — title block, tables, embedded figures, callouts, headers/footers, and consistent typography. Use when the user explicitly asks for an editable Word document or a deliverable that will go through review cycles."
+description: "Generate professional, scientifically-styled Word (.docx) reports with python-docx — title block, tables, embedded figures, callouts, headers/footers, and consistent typography. Use when the user explicitly asks for an editable Word document or a deliverable that will go through review cycles."
 category: "reporting"
 keywords: "docx, word, python-docx, scientific report, report generation, tables, figures, hyperlinks, brand styling"
 version: "1.0"

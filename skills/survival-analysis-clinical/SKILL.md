@@ -2,7 +2,7 @@
 id: "skill_fe5d2429fc6d49bea8c97e31be117556"
 name: "survival-analysis-clinical"
 display-name: "Clinical Survival & Outcome Analysis"
-short-description: "Kaplan-Meier estimation, Cox proportional hazards regression, and risk stratification on clinical time-to-event data. Use when you have time + event columns and want HRs with 95% CI, log-rank-tested risk groups, and survival curves."
+description: "Kaplan-Meier estimation, Cox proportional hazards regression, and risk stratification on clinical time-to-event data. Use when you have time + event columns and want HRs with 95% CI, log-rank-tested risk groups, and survival curves."
 category: "clinical"
 keywords: "survival, Kaplan-Meier, Cox regression, hazard ratio, proportional hazards, risk stratification, c-index, TCGA"
 version: "1.0"
